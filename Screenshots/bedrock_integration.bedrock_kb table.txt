@@ -1,0 +1,2 @@
+Id,Start,Statement,Status,Response,Duration
+1,12:7:7,SELECT\ntable_schema || '.' || table_name as show_tables\nFROM\ninformation_schema.tables\nWHERE\ntable_type = 'BASE TABLE'\nAND\ntable_schema = 'bedrock_integration'\n,success,1 rows returned,true,683 ms

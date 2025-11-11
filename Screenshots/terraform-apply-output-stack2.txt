@@ -1,0 +1,2 @@
+bedrock_knowledge_base_arn = "arn:aws:bedrock:us-east-1:663156560286:knowledge-base/IGI3VIHM31"
+bedrock_knowledge_base_id = "IGI3VIHM31"

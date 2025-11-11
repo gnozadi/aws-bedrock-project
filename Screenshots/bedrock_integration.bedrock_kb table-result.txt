@@ -1,0 +1,2 @@
+show_tables
+bedrock_integration.bedrock_kb

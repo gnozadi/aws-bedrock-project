@@ -1,0 +1,8 @@
+Id,Start,Statement,Status,Response,Duration
+1,12:4:48,CREATE EXTENSION IF NOT EXISTS vector\n,success,no rows changed,,727 ms
+2,12:4:49,CREATE SCHEMA IF NOT EXISTS bedrock_integration\n,success,no rows changed,,244 ms
+3,12:4:49,DO $$ BEGIN CREATE ROLE bedrock_user LOGIN; EXCEPTION WHEN duplicate_object THEN RAISE NOTICE 'Role already exists'; END $$\n,success,no rows changed,,438 ms
+4,12:4:49,GRANT ALL ON SCHEMA bedrock_integration to bedrock_user\n,success,no rows changed,,236 ms
+5,12:4:49,SET SESSION AUTHORIZATION bedrock_user\n,success,no rows changed,,239 ms
+6,12:4:50,"CREATE TABLE IF NOT EXISTS bedrock_integration.bedrock_kb (\nid uuid PRIMARY KEY,\nembedding vector(1536),\nchunks text,\nmetadata json\n)\n",success,no rows changed,,274 ms
+7,12:4:50,CREATE INDEX IF NOT EXISTS bedrock_kb_embedding_idx ON bedrock_integration.bedrock_kb USING hnsw (embedding vector_cosine_ops)\n,success,no rows changed,,429 ms

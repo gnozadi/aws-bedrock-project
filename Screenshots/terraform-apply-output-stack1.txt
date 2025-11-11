@@ -1,0 +1,17 @@
+aurora_arn = "arn:aws:rds:us-east-1:663156560286:cluster:my-aurora-serverless"
+aurora_endpoint = "my-aurora-serverless.cluster-cogvgmxlq4ud.us-east-1.rds.amazonaws.com"
+db_endpoint = "my-aurora-serverless.cluster-cogvgmxlq4ud.us-east-1.rds.amazonaws.com"
+db_reader_endpoint = "my-aurora-serverless.cluster-ro-cogvgmxlq4ud.us-east-1.rds.amazonaws.com"
+private_subnet_ids = [
+  "subnet-064d9c909e839ea3f",
+  "subnet-09a93b0df8d3c8cad",
+  "subnet-0f097d045d77d8c6d",
+]
+public_subnet_ids = [
+  "subnet-00866760f1409b8cd",
+  "subnet-0ea3220393a432fba",
+  "subnet-0151fdb3d1d1b2d6b",
+]
+rds_secret_arn = "arn:aws:secretsmanager:us-east-1:663156560286:secret:my-aurora-serverless-9JOdmO"
+s3_bucket_name = "arn:aws:s3:::bedrock-kb-663156560286"
+vpc_id = "vpc-042bfe2fd9b8ca664"
